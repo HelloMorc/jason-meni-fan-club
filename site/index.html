@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Jason Meni Fan Club</title>
+<meta name="claude:search" content="Home page of a multi-page fan club website for a contractor, styled like a construction company site in black and safety yellow. Visitors see a hero photo, featured projects, recent accomplishments, rotating customer testimonials, customer stories and a form to share their own story. Also a testimonials page or contractor showcase.">
+<meta name="description" content="A fan club for contractor Jason Meni: his projects, his accomplishments, and kind words from the customers he's worked for.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body class="js-off" data-page="home">
+<div class="progress" aria-hidden="true"></div>
+
+<header class="nav" id="nav">
+  <div class="wrap nav-inner">
+    <a class="logo" href="index.html" aria-label="Jason Meni Fan Club, home">
+      <span class="logo-mark">JM</span><span class="logo-text">Jason Meni<small>Fan Club</small></span>
+    </a>
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+    </button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html" data-page="home">Home</a></li>
+      <li><a href="projects.html" data-page="projects">Projects</a></li>
+      <li><a href="accomplishments.html" data-page="accomplishments">Accomplishments</a></li>
+      <li><a href="index.html#testimonials">Kind Words</a></li>
+      <li><a class="btn btn-solid" href="index.html#share">Share Yours</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="top">
+<!-- HERO -->
+<section class="hero grid-bg">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow">The Official Fan Club</span>
+      <h1>
+        <span class="line"><span>Built Right.</span></span>
+        <span class="line"><span>Remembered</span></span>
+        <span class="line"><span>Longer.</span></span>
+      </h1>
+      <p class="hero-lede">A home for everyone who's hired Jason Meni and can't stop talking about it. See the work, read what his customers have to say, and add your own story.</p>
+      <div class="hero-actions">
+        <a class="btn btn-solid" href="projects.html">See the Projects
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a class="btn btn-ghost" href="#testimonials">Read the Kind Words</a>
+      </div>
+    </div>
+    <div class="hero-visual reveal">
+      <div class="photo-frame" aria-hidden="true"></div>
+      <div class="photo">
+        <img id="heroPhoto" src="images/jason.jpg" alt="Jason Meni">
+        <div class="hazard" aria-hidden="true"></div>
+      </div>
+      <div class="badge" aria-hidden="true">
+        <svg viewBox="0 0 200 200">
+          <defs><path id="circlePath" d="M100,100 m-76,0 a76,76 0 1,1 152,0 a76,76 0 1,1 -152,0"/></defs>
+          <text font-family="Oswald, sans-serif" font-size="17" font-weight="600" letter-spacing="5" fill="#111"><textPath href="#circlePath">JASON MENI · FAN CLUB · BUILT RIGHT ·</textPath></text>
+        </svg>
+        <strong>JM</strong>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-track">
+    <span>Shows up on time</span><span>Honest quotes</span><span>Done right the first time</span><span>Leaves it spotless</span><span>Built to last</span><span>Answers the phone</span>
+    <span>Shows up on time</span><span>Honest quotes</span><span>Done right the first time</span><span>Leaves it spotless</span><span>Built to last</span><span>Answers the phone</span>
+  </div>
+</div>
+
+<!-- WHY -->
+<section class="section light" id="why">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div><span class="eyebrow">Why We're Fans</span><h2>What keeps people<br>coming back</h2></div>
+      <p>Plenty of contractors can swing a hammer. The reasons people start a fan club are a little harder to find.</p>
+    </div>
+    <div class="why-grid">
+      <article class="why-card reveal"><span class="why-num">01</span><h3>Craftsmanship</h3><p>Square, level, plumb, and built to outlast the warranty.</p></article>
+      <article class="why-card reveal"><span class="why-num">02</span><h3>Straight Talk</h3><p>Clear quotes, honest timelines, and no surprises when the bill comes.</p></article>
+      <article class="why-card reveal"><span class="why-num">03</span><h3>Respect for Your Home</h3><p>Shows up when he says he will and cleans up before he leaves.</p></article>
+      <article class="why-card reveal"><span class="why-num">04</span><h3>The Little Things</h3><p>Trim lines, caulk beads, and all the details most people never notice.</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- FEATURED PROJECTS -->
+<section class="section dark" id="work">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div><span class="eyebrow">Featured Work</span><h2>Recent<br>projects</h2></div>
+      <p>A few jobs worth showing off. Open any project for photos and the full story.</p>
+    </div>
+    <div class="proj-grid" id="featuredProjects"></div>
+    <div class="center-cta reveal"><a class="btn btn-ghost" href="projects.html">All Projects
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+  </div>
+</section>
+
+<!-- ACCOMPLISHMENT HIGHLIGHTS -->
+<section class="section dark" id="highlights" style="padding-top:0">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div><span class="eyebrow">Track Record</span><h2>Accomplishments</h2></div>
+      <p>Milestones, recognition and credentials picked up along the way.</p>
+    </div>
+    <div class="acc-strip" id="accStrip"></div>
+    <div class="center-cta reveal"><a class="btn btn-ghost" href="accomplishments.html">The Full Timeline
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="section dark" id="testimonials" style="padding-top:0">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div><span class="eyebrow">Kind Words</span><h2>What people say<br>about Jason</h2></div>
+      <p>Straight from the folks who've hired him.</p>
+    </div>
+    <div class="featured reveal" aria-roledescription="carousel" aria-label="Featured testimonials">
+      <span class="quote-mark" aria-hidden="true">&ldquo;</span>
+      <div class="slides" id="slides" aria-live="polite"></div>
+      <div class="slider-ctrl">
+        <div class="dots" id="dots" role="group" aria-label="Choose a testimonial"></div>
+        <div class="arrows">
+          <button class="arrow" id="prev" aria-label="Previous testimonial"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button>
+          <button class="arrow" id="next" aria-label="Next testimonial"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+        </div>
+      </div>
+    </div>
+    <div class="wall" id="wall"></div>
+    <div class="more-wrap" id="moreWrap" hidden><button class="btn btn-ghost" id="moreBtn">Show more kind words</button></div>
+  </div>
+</section>
+
+<!-- STORIES -->
+<section class="section light" id="stories">
+  <div class="wrap stories-grid">
+    <div class="stories-intro reveal">
+      <span class="eyebrow">Customer Stories</span>
+      <h2>Every job<br>has a story</h2>
+      <p>The longer version: what the project was, what it was like working with Jason, and how it turned out.</p>
+      <a class="btn btn-dark" href="#share">Tell Us Yours
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    </div>
+    <div id="storyList" class="reveal"></div>
+  </div>
+</section>
+
+<!-- SHARE -->
+<section class="section share" id="share">
+  <div class="wrap share-grid">
+    <div class="reveal">
+      <span class="eyebrow">Join the Club</span>
+      <h2>Got a Jason<br>story?</h2>
+      <p class="share-lede">If Jason has worked on your place, we'd love to hear how it went. Send it over, and it may be featured on this page.</p>
+    </div>
+    <form class="form reveal" id="shareForm" novalidate>
+      <div class="row2">
+        <div class="field"><label for="f-name">Your name</label><input id="f-name" name="name" autocomplete="name" required></div>
+        <div class="field"><label for="f-project">Project</label><input id="f-project" name="project" placeholder="e.g. Deck, kitchen, roof"></div>
+      </div>
+      <div class="field"><label for="f-story">Your story</label><textarea id="f-story" name="story" required></textarea></div>
+      <button class="btn btn-solid" type="submit">Send My Story
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+      <p class="form-note" id="formNote">This opens your email app with your story filled in.</p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <a class="logo" href="index.html"><span class="logo-mark">JM</span><span class="logo-text">Jason Meni<small>Fan Club</small></span></a>
+    <nav aria-label="Footer"><a href="projects.html">Projects</a><a href="accomplishments.html">Accomplishments</a><a href="index.html#testimonials">Kind Words</a><a href="index.html#share">Share Yours</a></nav>
+    <span>Fan-made with appreciation · <span class="year"></span></span>
+    <a class="to-top" href="#top" aria-label="Back to top"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg></a>
+  </div>
+</footer>
+
+<script src="assets/site.js"></script>
+<script src="assets/home.js"></script>
+</body>
+</html>

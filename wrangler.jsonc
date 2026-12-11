@@ -1,0 +1,8 @@
+// Cloudflare settings: serve the files in the "site" folder as a static website.
+{
+  "name": "jason-meni-fan-club",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./site"
+  }
+}

@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Accomplishments · Jason Meni Fan Club</title>
+<meta name="description" content="Milestones, recognition and credentials from contractor Jason Meni's career.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body class="js-off" data-page="accomplishments">
+<div class="progress" aria-hidden="true"></div>
+
+<header class="nav" id="nav">
+  <div class="wrap nav-inner">
+    <a class="logo" href="index.html" aria-label="Jason Meni Fan Club, home">
+      <span class="logo-mark">JM</span><span class="logo-text">Jason Meni<small>Fan Club</small></span>
+    </a>
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+    </button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html" data-page="home">Home</a></li>
+      <li><a href="projects.html" data-page="projects">Projects</a></li>
+      <li><a href="accomplishments.html" data-page="accomplishments">Accomplishments</a></li>
+      <li><a href="index.html#testimonials">Kind Words</a></li>
+      <li><a class="btn btn-solid" href="index.html#share">Share Yours</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="top">
+<section class="page-hero grid-bg">
+  <div class="wrap">
+    <span class="eyebrow">Track Record</span>
+    <h1>Accomplish&shy;ments<span>.</span></h1>
+    <p>The milestones, recognition and credentials Jason has earned over the years, newest first.</p>
+  </div>
+</section>
+
+<section class="section light">
+  <div class="wrap">
+    <div class="chips" id="filters" role="group" aria-label="Filter accomplishments by type" hidden></div>
+    <div class="timeline" id="timeline"></div>
+  </div>
+</section>
+
+<section class="section dark">
+  <div class="wrap share-grid" style="align-items:center">
+    <div class="reveal">
+      <span class="eyebrow">See It for Yourself</span>
+      <h2 style="margin-top:18px">The work<br>behind it</h2>
+    </div>
+    <div class="reveal">
+      <p class="hero-lede" style="margin-bottom:28px">Every one of these started on a job site. Take a look at the projects.</p>
+      <a class="btn btn-solid" href="projects.html">See the Projects
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <a class="logo" href="index.html"><span class="logo-mark">JM</span><span class="logo-text">Jason Meni<small>Fan Club</small></span></a>
+    <nav aria-label="Footer"><a href="projects.html">Projects</a><a href="accomplishments.html">Accomplishments</a><a href="index.html#testimonials">Kind Words</a><a href="index.html#share">Share Yours</a></nav>
+    <span>Fan-made with appreciation · <span class="year"></span></span>
+    <a class="to-top" href="#top" aria-label="Back to top"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg></a>
+  </div>
+</footer>
+
+<script src="assets/site.js"></script>
+<script>
+(async function () {
+  const { $, el, img, paragraphs, load, observe, chips } = JM;
+  const items = await load("accomplishments", []);
+  const tl = $("#timeline");
+  function render(filter) {
+    tl.innerHTML = "";
+    items.forEach(a => {
+      if (filter && (a.category || "").trim() !== filter) return;
+      const item = el("div", "t-item reveal"), card = el("article", "t-card");
+      card.appendChild(el("span", "t-year", a.year));
+      if (a.category) card.appendChild(el("span", "tag", a.category));
+      card.appendChild(el("h3", null, a.title));
+      paragraphs(a.description).forEach(p => card.appendChild(el("p", null, p)));
+      if (a.image) card.appendChild(img(a.image, a.title));
+      item.appendChild(card); tl.appendChild(item); observe(item);
+    });
+    tl.classList.toggle("is-empty", !tl.children.length);
+    if (!tl.children.length) { const e = el("div", "empty", "Accomplishments will show up here once they're added."); tl.appendChild(e); }
+  }
+  chips($("#filters"), items.map(a => a.category), render);
+  render(null);
+})();
+</script>
+</body>
+</html>

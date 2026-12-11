@@ -1,0 +1,30 @@
+[
+  {
+    "year": "Year",
+    "title": "PLACEHOLDER: Most recent accomplishment",
+    "category": "Award",
+    "description": "A sentence or two about it: who gave it, what it was for, why it matters.",
+    "image": ""
+  },
+  {
+    "year": "Year",
+    "title": "PLACEHOLDER: Accomplishment title",
+    "category": "Certification",
+    "description": "Description goes here.",
+    "image": ""
+  },
+  {
+    "year": "Year",
+    "title": "PLACEHOLDER: Accomplishment title",
+    "category": "Milestone",
+    "description": "Description goes here.",
+    "image": ""
+  },
+  {
+    "year": "Year",
+    "title": "PLACEHOLDER: Accomplishment title",
+    "category": "Milestone",
+    "description": "Description goes here.",
+    "image": ""
+  }
+]

@@ -1,0 +1,37 @@
+[
+  {
+    "quote": "PLACEHOLDER: Replace with a real testimonial, the one that says it best.",
+    "name": "Customer Name",
+    "project": "Project type · City",
+    "photo": "",
+    "featured": true
+  },
+  {
+    "quote": "PLACEHOLDER: A second favorite quote for the rotating slider.",
+    "name": "Customer Name",
+    "project": "Project type · City",
+    "photo": "",
+    "featured": true
+  },
+  {
+    "quote": "PLACEHOLDER: Testimonial text goes here.",
+    "name": "Customer Name",
+    "project": "Project type",
+    "photo": "",
+    "featured": false
+  },
+  {
+    "quote": "PLACEHOLDER: Testimonial text goes here. Longer ones are fine; the cards grow to fit.",
+    "name": "Customer Name",
+    "project": "Project type",
+    "photo": "",
+    "featured": false
+  },
+  {
+    "quote": "PLACEHOLDER: Testimonial text goes here.",
+    "name": "Customer Name",
+    "project": "Project type",
+    "photo": "",
+    "featured": false
+  }
+]

@@ -1,0 +1,68 @@
+[
+  {
+    "title": "PLACEHOLDER: Project name",
+    "category": "Remodel",
+    "location": "City",
+    "year": "Year",
+    "cover": "",
+    "gallery": [],
+    "summary": "One line about the project, shown on its card.",
+    "description": "The full write-up, shown when someone opens the project.\n\nLeave a blank line between paragraphs.",
+    "featured": true
+  },
+  {
+    "title": "PLACEHOLDER: Project name",
+    "category": "Outdoor",
+    "location": "City",
+    "year": "Year",
+    "cover": "",
+    "gallery": [],
+    "summary": "One line about the project.",
+    "description": "Full description goes here.",
+    "featured": true
+  },
+  {
+    "title": "PLACEHOLDER: Project name",
+    "category": "New Build",
+    "location": "City",
+    "year": "Year",
+    "cover": "",
+    "gallery": [],
+    "summary": "One line about the project.",
+    "description": "Full description goes here.",
+    "featured": true
+  },
+  {
+    "title": "PLACEHOLDER: Project name",
+    "category": "Remodel",
+    "location": "City",
+    "year": "Year",
+    "cover": "",
+    "gallery": [],
+    "summary": "One line about the project.",
+    "description": "Full description goes here.",
+    "featured": false
+  },
+  {
+    "title": "PLACEHOLDER: Project name",
+    "category": "Outdoor",
+    "location": "City",
+    "year": "Year",
+    "cover": "",
+    "gallery": [],
+    "summary": "One line about the project.",
+    "description": "Full description goes here.",
+    "featured": false
+  },
+  {
+    "title": "PLACEHOLDER: Project name",
+    "category": "Repair",
+    "location": "City",
+    "year": "Year",
+    "cover": "",
+    "gallery": [],
+    "summary": "One line about the project.",
+    "description": "Full description goes here.",
+    "featured": false
+  }
+]
