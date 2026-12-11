@@ -1,0 +1,126 @@
+media:
+  input: site/images/uploads
+  output: images/uploads
+
+content:
+  - name: projects
+    label: Projects
+    type: file
+    path: site/data/projects.json
+    list: true
+    fields:
+      - name: title
+        label: Project name
+        type: string
+        required: true
+      - name: category
+        label: Type of project
+        type: string
+        description: e.g. Remodel, Outdoor, New Build. Projects with the same type are grouped by the filter buttons.
+      - name: location
+        label: Location
+        type: string
+      - name: year
+        label: Year
+        type: string
+      - name: cover
+        label: Main photo
+        type: image
+      - name: gallery
+        label: More photos
+        type: image
+        list: true
+      - name: summary
+        label: Short summary (shown on the card)
+        type: string
+      - name: description
+        label: Full description
+        type: text
+        description: Leave a blank line between paragraphs.
+      - name: featured
+        label: Show on the home page
+        type: boolean
+        description: The first three projects with this on appear on the home page.
+
+  - name: accomplishments
+    label: Accomplishments
+    type: file
+    path: site/data/accomplishments.json
+    list: true
+    fields:
+      - name: year
+        label: Year
+        type: string
+        required: true
+      - name: title
+        label: Title
+        type: string
+        required: true
+      - name: category
+        label: Type
+        type: string
+        description: e.g. Award, Certification, Milestone. Used for the filter buttons.
+      - name: description
+        label: Description
+        type: text
+        description: Leave a blank line between paragraphs. Keep the newest at the top of the list; the first three show on the home page.
+      - name: image
+        label: Photo (optional)
+        type: image
+
+  - name: testimonials
+    label: Testimonials
+    type: file
+    path: site/data/testimonials.json
+    list: true
+    fields:
+      - name: quote
+        label: What they said
+        type: text
+        required: true
+      - name: name
+        label: Customer name
+        type: string
+        required: true
+      - name: project
+        label: Project (and city)
+        type: string
+      - name: photo
+        label: Customer photo (optional)
+        type: image
+      - name: featured
+        label: Show in the big rotating slider
+        type: boolean
+
+  - name: stories
+    label: Customer stories
+    type: file
+    path: site/data/stories.json
+    list: true
+    fields:
+      - name: title
+        label: Story title
+        type: string
+        required: true
+      - name: meta
+        label: Customer name · Project
+        type: string
+      - name: photo
+        label: Photo (optional)
+        type: image
+      - name: story
+        label: The story
+        type: text
+        description: Leave a blank line between paragraphs.
+
+  - name: settings
+    label: Site settings
+    type: file
+    path: site/data/settings.json
+    fields:
+      - name: story_email
+        label: Email address for "Share your story" submissions
+        type: string
+      - name: hero_photo
+        label: Main photo of Jason (home page)
+        type: image
