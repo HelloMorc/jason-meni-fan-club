@@ -150,6 +150,13 @@
     "image": "images/uploads/2014-08-07 2.jpg"
   },
   {
+    "year": "2014",
+    "title": "TDCJ",
+    "category": "Incarceration",
+    "description": "Entered TDCJ on 12/23/2014",
+    "image": "images/uploads/2014-12-23.jpg"
+  },
+  {
     "year": "2018",
     "title": "Wichita Falls, TX",
     "category": "Arrest",
@@ -158,10 +165,24 @@
   },
   {
     "year": "2018",
+    "title": "TDCJ",
+    "category": "Incarceration",
+    "description": "Entered TDCJ on 6/01/2018",
+    "image": "images/uploads/2018-06-01.jpg"
+  },
+  {
+    "year": "2018",
     "title": "Wichita Falls, TX",
     "category": "Arrest",
     "description": "Arrested on 07/12/2018 by Wichita County Sheriff's Office\n\nReleased: 01/18/2019\n\n1. FORGERY - (03/09/2018) - Warrant - $2500 bond\n\n2. PAROLE VIOLATION ",
     "image": "images/uploads/2018-08-01.jpg"
+  },
+  {
+    "year": "2019",
+    "title": "TDCJ",
+    "category": "Incarceration",
+    "description": "Entered TDCJ on 01/23/2019",
+    "image": "images/uploads/2019-01-23.jpg"
   },
   {
     "year": "2024",
