@@ -1,13 +1,24 @@
 [
   {
-    "title": "PLACEHOLDER: Project name",
-    "category": "Remodel",
-    "location": "City",
-    "year": "Year",
-    "cover": "",
-    "gallery": [],
-    "summary": "One line about the project, shown on its card.",
-    "description": "The full write-up, shown when someone opens the project.\n\nLeave a blank line between paragraphs.",
+    "title": "SANTO ALOAK",
+    "category": "Electrical",
+    "location": "Amarillo, Texas",
+    "year": "2023",
+    "cover": "images/uploads/7 copy.jpeg",
+    "gallery": [
+      "images/uploads/8.jpeg",
+      "images/uploads/9.jpeg",
+      "images/uploads/10.jpeg",
+      "images/uploads/11.jpeg",
+      "images/uploads/12.jpeg",
+      "images/uploads/13.jpeg",
+      "images/uploads/14.jpeg",
+      "images/uploads/15.jpeg",
+      "images/uploads/16.jpeg",
+      "images/uploads/17.jpeg"
+    ],
+    "summary": "He’s a constant liar and is untrustworthy don’t hire him you will regret it.",
+    "description": "Beware of GBM Quality Services LLC they're a shady contractor company. I hired the owner Jason Menikheim, back in July to install two electric panel boxes and also for foundation repair on duplex. \n\nWe agreed on a price of 4,500 I gave him half upfront which was 2,250 he told me the job was going be complete in 2 weeks. He’s has only done about 30% of the work. \n\nI gave him many chances to make it right but he continues to give me the runaround it’s been almost 3 months past the deadline,for him to complete the job and I have lost all hope of him finishing the job. He’s a constant liar and is untrustworthy don’t hire him you will regret it.",
     "featured": true
   },
   {
@@ -15,8 +26,6 @@
     "category": "Outdoor",
     "location": "City",
     "year": "Year",
-    "cover": "",
-    "gallery": [],
     "summary": "One line about the project.",
     "description": "Full description goes here.",
     "featured": true
@@ -26,8 +35,6 @@
     "category": "New Build",
     "location": "City",
     "year": "Year",
-    "cover": "",
-    "gallery": [],
     "summary": "One line about the project.",
     "description": "Full description goes here.",
     "featured": true
@@ -37,8 +44,6 @@
     "category": "Remodel",
     "location": "City",
     "year": "Year",
-    "cover": "",
-    "gallery": [],
     "summary": "One line about the project.",
     "description": "Full description goes here.",
     "featured": false
@@ -48,8 +53,6 @@
     "category": "Outdoor",
     "location": "City",
     "year": "Year",
-    "cover": "",
-    "gallery": [],
     "summary": "One line about the project.",
     "description": "Full description goes here.",
     "featured": false
@@ -59,8 +62,6 @@
     "category": "Repair",
     "location": "City",
     "year": "Year",
-    "cover": "",
-    "gallery": [],
     "summary": "One line about the project.",
     "description": "Full description goes here.",
     "featured": false
