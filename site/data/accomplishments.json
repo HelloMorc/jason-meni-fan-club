@@ -41,13 +41,6 @@
   },
   {
     "year": "2009",
-    "title": "Wichita Falls, TX",
-    "category": "Arrest",
-    "description": "Arrested on 11/20/2009 by Wichita County Sheriff's Office. \n\nReleased on 02/04/2010\n\n1. Forgery (12/5/2008) - Warrant - $20,000 bond \n\n2. Unauthorized Use of Motor Vehicle (12/3/2008) - Warrant - $10,000 bond \n\n3. Theft - (11/19/2009) - On-View - $5,000 bond \n\n4. Theft  ($50 - $500) (11/19/2009) - On-View - $500 bond \n\n5. Grand Theft - Fugitive from Justice",
-    "image": "images/uploads/2009-11-20.jpg"
-  },
-  {
-    "year": "2009",
     "title": "Caddo County, OK",
     "category": "Arrest",
     "description": "Arrested on 02/03/2009\n\nCharge: Forgery\n\nCause No: CF-2009-00013"
@@ -57,6 +50,13 @@
     "title": "Kiowa County, OK",
     "category": "Arrest",
     "description": "Charged with Obtaining Cash and/or Merchandise by Bogus Check on 06/01/2009\n\nCause No: CM-2009-00124"
+  },
+  {
+    "year": "2009",
+    "title": "Wichita Falls, TX",
+    "category": "Arrest",
+    "description": "Arrested on 11/20/2009 by Wichita County Sheriff's Office. \n\nReleased on 02/04/2010\n\n1. Forgery (12/5/2008) - Warrant - $20,000 bond \n\n2. Unauthorized Use of Motor Vehicle (12/3/2008) - Warrant - $10,000 bond \n\n3. Theft - (11/19/2009) - On-View - $5,000 bond \n\n4. Theft  ($50 - $500) (11/19/2009) - On-View - $500 bond \n\n5. Grand Theft - Fugitive from Justice",
+    "image": "images/uploads/2009-11-20.jpg"
   },
   {
     "year": "2010",
@@ -189,6 +189,13 @@
     "category": "Incarceration",
     "description": "Entered TDCJ on 01/23/2019",
     "image": "images/uploads/2019-01-23.jpg"
+  },
+  {
+    "year": "2021",
+    "title": "Comanche, OK",
+    "category": "Arrest",
+    "description": "Arrested on 01/07/2021 by Comanche County Sheriff's Office",
+    "image": "images/uploads/2021-01.jpg"
   },
   {
     "year": "2024",
