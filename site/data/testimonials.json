@@ -1,37 +1,32 @@
 [
   {
-    "quote": "PLACEHOLDER: Replace with a real testimonial, the one that says it best.",
-    "name": "Customer Name",
-    "project": "Project type · City",
-    "photo": "",
+    "quote": "He owes me $6k . Made one payment of $1000 . Never seen or heard from him again.",
+    "name": "Ben Terhune",
+    "project": "General · Amarillo",
     "featured": true
   },
   {
-    "quote": "PLACEHOLDER: A second favorite quote for the rotating slider.",
-    "name": "Customer Name",
-    "project": "Project type · City",
-    "photo": "",
+    "quote": "If i ever see his face again, I'm going to jail",
+    "name": "Kevin Mullins",
+    "project": "Employee · Amarillo",
     "featured": true
   },
   {
-    "quote": "PLACEHOLDER: Testimonial text goes here.",
-    "name": "Customer Name",
-    "project": "Project type",
-    "photo": "",
+    "quote": "This ‘’man’’ hires young men and doesn’t pay them. He owes my nephew and my son money for hard labor they did. DO NOT hire this guy. 😡😡😡😡 \n\nDIG YOUR OWN HOLES IN 100° weather Jason",
+    "name": "Casie Hawkins",
+    "project": "Employee · Amarillo",
     "featured": false
   },
   {
-    "quote": "PLACEHOLDER: Testimonial text goes here. Longer ones are fine; the cards grow to fit.",
-    "name": "Customer Name",
-    "project": "Project type",
-    "photo": "",
+    "quote": "That man owes me so much money. We were his only two employees for months.",
+    "name": "Zowieanah Gooetz",
+    "project": "Employee · Amarillo",
     "featured": false
   },
   {
-    "quote": "PLACEHOLDER: Testimonial text goes here.",
-    "name": "Customer Name",
-    "project": "Project type",
-    "photo": "",
+    "quote": "My daughter. He took her money to buy a car from an auction and ghosted her.",
+    "name": "Connie Hulsey",
+    "project": "Employee · Amarillo",
     "featured": false
   }
 ]
